@@ -1,10 +1,5 @@
 # 📊 Projet Data – Analyse de l’Attrition des Employés
 
-![Python](https://img.shields.io/badge/python-3.10-blue)
-![Power BI](https://img.shields.io/badge/PowerBI-DataViz-yellow)
-![Status](https://img.shields.io/badge/status-en%20cours-orange)
-![Licence](https://img.shields.io/badge/licence-MIT-green)
-
 ---
 
 ## 🎯 Objectif du projet
